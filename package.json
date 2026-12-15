@@ -1,0 +1,39 @@
+{
+  "name": "metaout-core",
+  "version": "0.1.0",
+  "description": "Zero-dependency lossless binary metadata inspector and stripper for JPEG, PNG, WebP, PDF, and MP4/MOV (EXIF, GPS, ComfyUI/SD prompts, C2PA, XMP, IPTC, PDF Info).",
+  "type": "module",
+  "main": "./src/metadata-engine.js",
+  "exports": {
+    ".": "./src/metadata-engine.js",
+    "./mp4-engine": "./src/mp4-engine.js",
+    "./zip-store": "./src/zip-store.js"
+  },
+  "bin": {
+    "metaout": "./bin/metaout.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "keywords": [
+    "exif",
+    "c2pa",
+    "comfyui",
+    "metadata-remover",
+    "lossless",
+    "pdf",
+    "privacy"
+  ],
+  "author": "MetaOut",
+  "license": "MIT",
+  "homepage": "https://metaout.com/",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
